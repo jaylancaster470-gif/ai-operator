@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.env*
+!.env.example
+.playwright-cli
+output
+*.log
+.DS_Store
+README.md
+AGENTS.md
+CLAUDE.md
+tsconfig.tsbuildinfo
+leads.json

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "b17d5023-8c9e-4ee3-a6ce-4ad636512bb5",
+    "name": "Test Lead",
+    "email": "test@test.com",
+    "phone": "555-1234",
+    "business_name": "Test Corp",
+    "selected_tier": "operator",
+    "voice_enabled": false,
+    "status": "lead",
+    "created_at": "2026-04-23T08:41:44.201Z"
+  }
+]

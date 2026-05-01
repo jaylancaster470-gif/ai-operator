@@ -1,0 +1,210 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]: OS
+          - generic [ref=e9]:
+            - paragraph [ref=e10]: Community Wealth Builders
+            - paragraph [ref=e11]: Voice Command OS
+        - generic [ref=e12]: Command fabric online
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: No more floating voice agents
+          - heading "A home base for every voice command, agent, and workflow." [level=1] [ref=e17]
+          - paragraph [ref=e18]: "This dashboard turns loose voice agents into an operating system: speak a command, route it to the right AI operator, track the handoff, and keep Community Wealth Builders moving from one command center."
+          - generic [ref=e19]:
+            - generic [ref=e20]: One command layer for every voice agent, workflow, and data lane.
+            - generic [ref=e21]: Role-aware routing so commands land with the right operator instead of floating loose.
+            - generic [ref=e22]: Audit-ready activity history for intake, operations, investment, and follow-up work.
+            - generic [ref=e23]: A dashboard home base that can grow into real auth, client records, and live integrations.
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - paragraph [ref=e28]: Command console
+              - heading "Standing by" [level=2] [ref=e29]
+            - button "Speak command" [ref=e30]
+          - generic [ref=e31]:
+            - text: Type or dictate an OS command
+            - textbox "Type or dictate an OS command" [ref=e32]:
+              - /placeholder: "Example: Operator, summarize the new member intake and assign the next follow-up."
+              - text: Hey Operator, walk me through how to join the co-op cafe program.
+            - generic [ref=e33]:
+              - paragraph [ref=e34]: Routes to Neighborhood Guide → Community Intake & Triage
+              - button "Route command" [ref=e35]
+          - generic [ref=e36]:
+            - paragraph [ref=e37]: OS response
+            - paragraph [ref=e38]: Select a command or speak into the OS to route work to the right voice agent.
+    - generic [ref=e39]:
+      - article [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - paragraph [ref=e43]: Response Speed
+            - paragraph [ref=e44]: daily
+          - paragraph [ref=e45]: "8"
+        - paragraph [ref=e46]: Average time from command reception to delivery of actionable guidance.
+        - paragraph [ref=e49]: "Target: 5 seconds · Steward: Engineering + Experience team"
+      - article [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - paragraph [ref=e53]: Trust Score
+            - paragraph [ref=e54]: weekly
+          - paragraph [ref=e55]: "4.6"
+        - paragraph [ref=e56]: Resident-rated trust in the AI operator’s guidance during interactions.
+        - paragraph [ref=e59]: "Target: 4.8 scale 1-5 · Steward: Community Feedback Council"
+      - article [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - paragraph [ref=e63]: Successful Handoff Rate
+            - paragraph [ref=e64]: monthly
+          - paragraph [ref=e65]: 92%
+        - paragraph [ref=e66]: Percentage of commands that reach the right human team or lane before escalation.
+        - paragraph [ref=e69]: "Target: 97 percent · Steward: Operations Bureau"
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - paragraph [ref=e74]: Agent housing
+            - heading "Voice agents" [level=2] [ref=e75]
+          - generic [ref=e76]: 3 active
+        - generic [ref=e77]:
+          - button "Neighborhood Guide extended Fielding inbound needs from community members and allies Translate lived-experience priorities into coordinated actions. voice sms web-chat" [ref=e78]:
+            - generic [ref=e79]:
+              - heading "Neighborhood Guide" [level=3] [ref=e80]
+              - generic [ref=e81]: extended
+            - paragraph [ref=e82]: Fielding inbound needs from community members and allies
+            - paragraph [ref=e83]: Translate lived-experience priorities into coordinated actions.
+            - generic [ref=e84]:
+              - generic [ref=e85]: voice
+              - generic [ref=e86]: sms
+              - generic [ref=e87]: web-chat
+          - button "Chain Office Operator business-hours Supporting internal teams in grant reporting, scheduling, and follow-ups Keep the operations backbone humming so people stay in service. voice teams email" [ref=e88]:
+            - generic [ref=e89]:
+              - heading "Chain Office Operator" [level=3] [ref=e90]
+              - generic [ref=e91]: business-hours
+            - paragraph [ref=e92]: Supporting internal teams in grant reporting, scheduling, and follow-ups
+            - paragraph [ref=e93]: Keep the operations backbone humming so people stay in service.
+            - generic [ref=e94]:
+              - generic [ref=e95]: voice
+              - generic [ref=e96]: teams
+              - generic [ref=e97]: email
+          - button "Investment Sensei 24/7 Querying capital planning, impact metrics, and partnership data Surface capital sources that honor community ownership. voice api dashboard" [ref=e98]:
+            - generic [ref=e99]:
+              - heading "Investment Sensei" [level=3] [ref=e100]
+              - generic [ref=e101]: 24/7
+            - paragraph [ref=e102]: Querying capital planning, impact metrics, and partnership data
+            - paragraph [ref=e103]: Surface capital sources that honor community ownership.
+            - generic [ref=e104]:
+              - generic [ref=e105]: voice
+              - generic [ref=e106]: api
+              - generic [ref=e107]: dashboard
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - paragraph [ref=e110]: Routing fabric
+          - heading "Command lanes" [level=2] [ref=e111]
+          - generic [ref=e112]:
+            - 'button "Community Intake & Triage Lead: Community Wealth Builders intake team critical Surface urgent needs (employment, finance, care) and ensure neighbors reach the right squad. Advances mutual aid and worker-led priority setting." [ref=e113]':
+              - generic [ref=e114]:
+                - generic [ref=e115]:
+                  - heading "Community Intake & Triage" [level=3] [ref=e116]
+                  - paragraph [ref=e117]: "Lead: Community Wealth Builders intake team"
+                - generic [ref=e118]: critical
+              - paragraph [ref=e119]: Surface urgent needs (employment, finance, care) and ensure neighbors reach the right squad.
+              - paragraph [ref=e120]: Advances mutual aid and worker-led priority setting.
+            - 'button "Operations Bureau Lead: Ops leadership team standard Coordinate scheduling, compliance, and reporting for cohousing, co-ops, and service teams. Demonstrates accountable stewardship across shared infrastructure." [ref=e121]':
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - heading "Operations Bureau" [level=3] [ref=e124]
+                  - paragraph [ref=e125]: "Lead: Ops leadership team"
+                - generic [ref=e126]: standard
+              - paragraph [ref=e127]: Coordinate scheduling, compliance, and reporting for cohousing, co-ops, and service teams.
+              - paragraph [ref=e128]: Demonstrates accountable stewardship across shared infrastructure.
+            - 'button "Strategic Investments & Learning Lead: Strategy & impact team emerging Answer impact projections, grant readiness questions, and co-investment scenarios. Elevates community knowledge as capital intelligence." [ref=e129]':
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - heading "Strategic Investments & Learning" [level=3] [ref=e132]
+                  - paragraph [ref=e133]: "Lead: Strategy & impact team"
+                - generic [ref=e134]: emerging
+              - paragraph [ref=e135]: Answer impact projections, grant readiness questions, and co-investment scenarios.
+              - paragraph [ref=e136]: Elevates community knowledge as capital intelligence.
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: Command examples
+          - button "New member orientation “Hey Operator, walk me through how to join the co-op cafe program.”" [ref=e140]:
+            - text: New member orientation
+            - generic [ref=e141]: “Hey Operator, walk me through how to join the co-op cafe program.”
+    - generic [ref=e142]:
+      - generic [ref=e143]:
+        - paragraph [ref=e144]: Live command history
+        - heading "Activity feed" [level=2] [ref=e145]
+        - generic [ref=e146]:
+          - article [ref=e147]:
+            - generic [ref=e148]:
+              - paragraph [ref=e149]: Resident intake routed
+              - generic [ref=e150]: 08:42
+            - paragraph [ref=e151]: Neighborhood Guide → Community Intake
+            - paragraph [ref=e152]: Matched co-op cafe inquiry to the community intake lane with a warm handoff.
+          - article [ref=e153]:
+            - generic [ref=e154]:
+              - paragraph [ref=e155]: Grant report queued
+              - generic [ref=e156]: 09:15
+            - paragraph [ref=e157]: Chain Office Operator → Operations Bureau
+            - paragraph [ref=e158]: Pulled job creation, wages, and local procurement notes for review.
+          - article [ref=e159]:
+            - generic [ref=e160]:
+              - paragraph [ref=e161]: Capital scenario drafted
+              - generic [ref=e162]: 10:05
+            - paragraph [ref=e163]: Investment Sensei → Strategic Investments
+            - paragraph [ref=e164]: Compared two ownership pilots and highlighted equity-impact tradeoffs.
+      - generic [ref=e165]:
+        - paragraph [ref=e166]: Build sequence
+        - heading "Deployment phases" [level=2] [ref=e167]
+        - generic [ref=e168]:
+          - article [ref=e169]:
+            - generic [ref=e170]:
+              - generic [ref=e171]: "1"
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - heading "Voice Foundations" [level=3] [ref=e174]
+                  - generic [ref=e175]: 4 weeks
+                - paragraph [ref=e176]: Define personas, intents, and infrastructure for reliable voice capture.
+                - list [ref=e177]:
+                  - listitem [ref=e178]:
+                    - generic [ref=e180]: Voice command glossary aligned to CWBs mission
+                  - listitem [ref=e181]:
+                    - generic [ref=e183]: Media integration + transcription pipeline baseline
+                  - listitem [ref=e184]:
+                    - generic [ref=e186]: Pilot routing lanes with fallback policies
+          - article [ref=e187]:
+            - generic [ref=e188]:
+              - generic [ref=e189]: "2"
+              - generic [ref=e190]:
+                - generic [ref=e191]:
+                  - heading "Operational Intelligence" [level=3] [ref=e192]
+                  - generic [ref=e193]: 6 weeks
+                - paragraph [ref=e194]: Surface metrics, lane instrumentation, and agent response training.
+                - list [ref=e195]:
+                  - listitem [ref=e196]:
+                    - generic [ref=e198]: Metric dashboard with real-time trust + speed tracking
+                  - listitem [ref=e199]:
+                    - generic [ref=e201]: Routing lane automation for intake, ops, and investments
+                  - listitem [ref=e202]:
+                    - generic [ref=e204]: Agent personas tuned with community language samples
+          - article [ref=e205]:
+            - generic [ref=e206]:
+              - generic [ref=e207]: "3"
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - heading "Community Expansion" [level=3] [ref=e210]
+                  - generic [ref=e211]: 5 weeks
+                - paragraph [ref=e212]: Scale lanes, integrate storytelling, and build stewarded ownership.
+                - list [ref=e213]:
+                  - listitem [ref=e214]:
+                    - generic [ref=e216]: Training for community council on using dashboards + voice lanes
+                  - listitem [ref=e217]:
+                    - generic [ref=e219]: Tooling for participatory update requests
+                  - listitem [ref=e220]:
+                    - generic [ref=e222]: Story-backed readiness handoff from builders to stewards
+    - generic [ref=e223]: Built as the command center for Community Wealth Builders voice agents — ready for auth, persistence, and live integrations.
+  - button "Open Next.js Dev Tools" [ref=e229] [cursor=pointer]:
+    - img [ref=e230]
+  - alert [ref=e233]
